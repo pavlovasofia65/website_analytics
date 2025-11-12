@@ -1,0 +1,21 @@
+user_id,product_id,timestamp
+user1,product4,2025-11-09 15:21:28
+user2,product2,2025-11-09 12:23:28
+user3,product3,2025-11-10 02:35:28
+user4,product1,2025-11-10 15:57:28
+user4,product4,2025-11-11 04:36:28
+user4,product5,2025-11-11 06:12:28
+user4,product3,2025-11-10 12:35:28
+user4,product2,2025-11-10 05:48:28
+user5,product1,2025-11-09 22:03:28
+user4,product1,2025-11-09 18:04:28
+user1,product2,2025-11-09 16:36:28
+user5,product4,2025-11-10 19:23:28
+user4,product4,2025-11-09 22:00:28
+user5,product5,2025-11-11 11:02:28
+user4,product5,2025-11-10 19:40:28
+user4,product5,2025-11-10 13:04:28
+user4,product5,2025-11-09 17:33:28
+user3,product3,2025-11-10 11:50:28
+user3,product5,2025-11-10 08:56:28
+user3,product4,2025-11-10 23:33:28
